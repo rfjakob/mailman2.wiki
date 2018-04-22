@@ -11,3 +11,16 @@ Abschiedsgruss an Mitglieder senden, die eine Liste abbestellen? | Nein
 # zu klicken. Default = 3 Tage ist ein bisschen kurz.
 PENDING_REQUEST_LIFE = days(30)
 ```
+
+### subscribe.html
+```
+<!-- lownoise -->
+<html>
+<head><title>Anmeldung für <MM-List-Name></title></head>
+<body>
+<h1>Anmeldung für <MM-List-Name></h1>
+Eine Bestätigungs-Email wurde an Sie versandt.
+Klicken Sie auf den Link in dieser Email um die Anmeldung abzuschließen.
+</body>
+</html>
+```
