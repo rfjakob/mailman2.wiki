@@ -1,4 +1,4 @@
-### Einstellungen im Webinterface:
+### Einstellungen im Webinterface
 
 | Setting | Value |
 | ------- | ----- |
