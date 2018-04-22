@@ -13,7 +13,7 @@ PENDING_REQUEST_LIFE = days(30)
 ```
 
 ### subscribe.html
-```
+```html
 <!-- lownoise -->
 <html>
 <head><title>Anmeldung für <MM-List-Name></title></head>
