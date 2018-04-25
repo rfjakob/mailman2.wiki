@@ -24,3 +24,8 @@ Klicken Sie auf den Link in dieser Email um die Anmeldung abzuschließen.
 </body>
 </html>
 ```
+
+### Footer
+```
+Abmelden: %(user_optionsurl)s?token=%(user_password)s
+```
