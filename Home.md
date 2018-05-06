@@ -27,5 +27,7 @@ Klicken Sie auf den Link in dieser Email um die Anmeldung abzuschließen.
 
 ### Footer
 ```
+_______________________________________________
+%(list_name)s Mailingliste von https://www.slp.at/
 Abmelden: %(user_optionsurl)s?token=%(user_password)s
 ```
