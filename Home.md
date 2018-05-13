@@ -2,8 +2,8 @@
 
 Datei | Wird verwendet bei
 ------- | -----
-verify.txt | Selbst eintragen über öffentliches Webinterface
-invite.txt | Invite über Admin Webinterface
+`verify.txt` | Selbst eintragen über öffentliches Webinterface
+`invite.txt` | Mass-Invite über Admin Webinterface
 
 ### Einstellungen im Webinterface
 
